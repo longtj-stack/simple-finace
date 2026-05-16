@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 数据卡片样式 */
+.stat-card {
+  background: var(--ant-color-bg-container);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card .label {
+  font-size: 14px;
+  color: var(--ant-color-text-secondary);
+  margin-bottom: 8px;
+}
+
+.stat-card .value {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.stat-card .change {
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.stat-card .change.positive {
+  color: #22C55E;
+}
+
+.stat-card .change.negative {
+  color: #EF4444;
+}
+
+/* 财务表格样式 */
+.finance-table {
+  width: 100%;
+}
+
+.finance-table .group-header {
+  background: var(--ant-color-fill-quaternary);
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+.finance-table .item-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--ant-color-border-secondary);
+  transition: background 0.2s;
+}
+
+.finance-table .item-row:hover {
+  background: var(--ant-color-fill-quaternary);
+}
+
+.finance-table .item-row .item-name {
+  flex: 1;
+  font-size: 14px;
+}
+
+.finance-table .item-row .item-amount {
+  font-weight: 500;
+  font-size: 14px;
+  min-width: 120px;
+  text-align: right;
+}
+
+.finance-table .item-row .item-actions {
+  margin-left: 8px;
+}
+
+.finance-table .subtotal-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  font-weight: 600;
+  border-top: 2px solid var(--ant-color-border);
+  margin-top: 4px;
+}
+
+.finance-table .total-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  font-weight: 700;
+  font-size: 16px;
+  background: var(--ant-color-primary-bg);
+  border-radius: 8px;
+  margin-top: 16px;
+}
+
+/* 趋势按钮 */
+.trend-btn {
+  cursor: pointer;
+  color: var(--ant-color-text-secondary);
+  transition: color 0.2s;
+  font-size: 16px;
+}
+
+.trend-btn:hover {
+  color: var(--ant-color-primary);
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .stat-card .value {
+    font-size: 20px;
+  }
+
+  .finance-table .item-row {
+    padding: 10px 8px;
+  }
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ant-color-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ant-color-text-quaternary);
+}
